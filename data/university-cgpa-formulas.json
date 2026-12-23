@@ -1,0 +1,22 @@
+[
+  {
+    "board": "CBSE",
+    "formula": "CGPA * 9.5",
+    "url": "https://fixkb.in/cbse-cgpa-to-percentage/"
+  },
+  {
+    "board": "VTU Belagavi (CBCS)",
+    "formula": "(CGPA - 0.75) * 10",
+    "url": "https://fixkb.in/vtu-cgpa-to-percentage/"
+  },
+  {
+    "board": "Anna University",
+    "formula": "CGPA * 10",
+    "url": "https://fixkb.in/anna-university-cgpa-to-percentage/"
+  },
+  {
+    "board": "All Indian Universities Hub",
+    "formula": "Board-specific",
+    "url": "https://fixkb.in/cgpa-to-percentage-calculator/"
+  }
+]

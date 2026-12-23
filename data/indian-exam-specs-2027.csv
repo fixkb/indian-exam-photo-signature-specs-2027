@@ -1,0 +1,12 @@
+id,exam,type,min_kb,max_kb,width_px,height_px,dpi,format,tool_url
+ssc-signature,SSC CGL / CHSL / MTS / GD,signature,10,20,240,80,200,JPG,https://fixkb.in/ssc-cgl-photo-signature-resizer/
+upsc-otr-photo,UPSC CSE / NDA / CDS (2027 OTR),photo,20,200,400,400,200,JPG,https://fixkb.in/upsc-photo-signature-resizer/
+upsc-3x-signature,UPSC CSE / NDA / CDS (2027 OTR),signature,20,100,380,380,200,JPG,https://fixkb.in/upsc-photo-signature-resizer/
+ibps-sbi-photo,IBPS & SBI PO / Clerk / SO,photo,20,50,200,230,200,JPG,https://fixkb.in/ibps-sbi-photo-signature-resizer/
+ibps-sbi-signature,IBPS & SBI PO / Clerk / SO,signature,10,20,140,60,200,JPG,https://fixkb.in/ibps-sbi-photo-signature-resizer/
+neet-jee-photo,NTA NEET UG / JEE Main / CUET,photo,10,200,275,354,200,JPG,https://fixkb.in/neet-jee-photo-signature-resizer/
+rrb-signature,RRB NTPC / ALP / Group D / JE,signature,30,49,140,60,200,JPG,https://fixkb.in/rrb-railway-photo-signature-resizer/
+gate-photo,GATE & IIT JAM,photo,5,200,480,640,200,JPG,https://fixkb.in/gate-photo-signature-resizer/
+state-psc-photo,"State PSC (UPPSC, BPSC, MPSC, TNPSC)",photo,20,50,275,354,200,JPG,https://fixkb.in/state-psc-photo-signature-resizer/
+pan-nsdl-photo,PAN Card (Protean NSDL),photo,10,48,213,213,300,JPG,https://fixkb.in/pan-card-photo-signature-resizer/
+pan-nsdl-signature,PAN Card (Protean NSDL),signature,10,48,400,200,600,JPG,https://fixkb.in/pan-card-photo-signature-resizer/
