@@ -1,0 +1,517 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /Lang (en) >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> /Contents 4 0 R /Annots [8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R] >>
+endobj
+4 0 obj
+<< /Length 8666 >>
+stream
+q
+0.80 w
+0.060 0.090 0.160 rg
+28.00 706.00 556.00 66.00 re f
+Q
+q
+0.80 w
+0.050 0.480 0.420 rg
+28.00 706.00 5.00 66.00 re f
+Q
+BT
+/F2 7.60 Tf
+0.550 0.880 0.980 rg
+1 0 0 1 41.00 756.00 Tm
+(INDIAN KYC, JFIF APP0 DPI & UNIVERSITY CGPA DIAGNOSTIC SHEET) Tj
+ET
+BT
+/F2 11.40 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 41.00 742.00 Tm
+(PAN 300/600 DPI JFIF Header, UIDAI Aadhaar Masking & CGPA Formula) Tj
+ET
+BT
+/F2 11.40 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 41.00 728.50 Tm
+(Checklist) Tj
+ET
+q
+0.80 w
+0.050 0.480 0.420 rg
+478.00 750.00 96.00 15.00 re f
+Q
+BT
+/F2 7.80 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 486.00 754.30 Tm
+(fixkb.in ->) Tj
+ET
+BT
+/F1 8.40 Tf
+0.220 0.270 0.340 rg
+1 0 0 1 30.00 693.00 Tm
+(Why resized JPEGs still fail PAN/Passport DPI checks \(and how APP0 JFIF byte headers fix it\), safe) Tj
+ET
+BT
+/F1 8.40 Tf
+0.220 0.270 0.340 rg
+1 0 0 1 30.00 682.50 Tm
+(offline Aadhaar masking, and official university CGPA conversion formulas.) Tj
+ET
+q
+0.70 w
+0.910 0.940 0.970 rg
+0.740 0.800 0.860 RG
+28.00 650.00 556.00 18.00 re B
+Q
+BT
+/F2 8.10 Tf
+0.070 0.120 0.180 rg
+1 0 0 1 33.00 655.80 Tm
+(Portal / Requirement) Tj
+ET
+BT
+/F2 8.10 Tf
+0.070 0.120 0.180 rg
+1 0 0 1 161.00 655.80 Tm
+(Exact Technical Specification) Tj
+ET
+BT
+/F2 8.10 Tf
+0.070 0.120 0.180 rg
+1 0 0 1 375.00 655.80 Tm
+(Root Cause of Rejection & Local Fix) Tj
+ET
+q
+0.55 w
+0.985 0.990 0.995 rg
+0.820 0.860 0.900 RG
+28.00 604.80 556.00 45.20 re B
+Q
+q 0.50 w 0.82 0.86 0.90 RG 156.00 604.80 m 156.00 650.00 l S Q
+q 0.50 w 0.82 0.86 0.90 RG 370.00 604.80 m 370.00 650.00 l S Q
+BT
+/F2 7.65 Tf
+0.060 0.110 0.180 rg
+1 0 0 1 33.00 639.50 Tm
+(UTIITSL PAN Portal) Tj
+ET
+BT
+/F2 7.65 Tf
+0.060 0.110 0.180 rg
+1 0 0 1 33.00 630.20 Tm
+(\(pan.utiitsl.com\)) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 639.50 Tm
+(Photo: 213x213 px at 300 DPI \(< 30 KB) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 630.20 Tm
+(JPG\). Signature: variable width at) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 620.90 Tm
+(strictly 600 DPI black/white \(< 60 KB) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 611.60 Tm
+(JPG\).) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 639.50 Tm
+(Standard phone/canvas exports write 72 or) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 630.20 Tm
+(96 DPI in JPEG APP0 bytes 13-17. Write) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 620.90 Tm
+(binary JFIF density=300 / 600 DPI.) Tj
+ET
+q
+0.55 w
+1.000 1.000 1.000 rg
+0.820 0.860 0.900 RG
+28.00 559.60 556.00 45.20 re B
+Q
+q 0.50 w 0.82 0.86 0.90 RG 156.00 559.60 m 156.00 604.80 l S Q
+q 0.50 w 0.82 0.86 0.90 RG 370.00 559.60 m 370.00 604.80 l S Q
+BT
+/F2 7.65 Tf
+0.060 0.110 0.180 rg
+1 0 0 1 33.00 594.30 Tm
+(Protean NSDL PAN) Tj
+ET
+BT
+/F2 7.65 Tf
+0.060 0.110 0.180 rg
+1 0 0 1 33.00 585.00 Tm
+(\(protean-tinpan.com\)) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 594.30 Tm
+(Photo: 3.5x2.5 cm \(276x197 px @ 200 DPI\),) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 585.00 Tm
+(<= 50 KB JPG. Signature: 2.0x4.5 cm) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 575.70 Tm
+(\(157x354 px @ 200 DPI\), <= 50 KB JPG.) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 594.30 Tm
+(Using UTIITSL's 213x213 square photo on) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 585.00 Tm
+(NSDL \(or vice versa\) triggers aspect-) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 575.70 Tm
+(ratio rejection; select matching agency) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 566.40 Tm
+(preset.) Tj
+ET
+q
+0.55 w
+0.985 0.990 0.995 rg
+0.820 0.860 0.900 RG
+28.00 523.70 556.00 35.90 re B
+Q
+q 0.50 w 0.82 0.86 0.90 RG 156.00 523.70 m 156.00 559.60 l S Q
+q 0.50 w 0.82 0.86 0.90 RG 370.00 523.70 m 370.00 559.60 l S Q
+BT
+/F2 7.65 Tf
+0.060 0.110 0.180 rg
+1 0 0 1 33.00 549.10 Tm
+(UIDAI Masked Aadhaar) Tj
+ET
+BT
+/F2 7.65 Tf
+0.060 0.110 0.180 rg
+1 0 0 1 33.00 539.80 Tm
+(KYC Sharing) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 549.10 Tm
+(Mask first 8 digits \(XXXX-XXXX-1234\)) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 539.80 Tm
+(leaving only last 4 digits visible across) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 530.50 Tm
+(BOTH front top & bottom card halves + QR.) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 549.10 Tm
+(Never upload unmasked Aadhaar to unknown) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 539.80 Tm
+(websites; burn solid black pixels over) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 530.50 Tm
+(first 8 digits locally in browser RAM.) Tj
+ET
+q
+0.55 w
+1.000 1.000 1.000 rg
+0.820 0.860 0.900 RG
+28.00 478.50 556.00 45.20 re B
+Q
+q 0.50 w 0.82 0.86 0.90 RG 156.00 478.50 m 156.00 523.70 l S Q
+q 0.50 w 0.82 0.86 0.90 RG 370.00 478.50 m 370.00 523.70 l S Q
+BT
+/F2 7.65 Tf
+0.060 0.110 0.180 rg
+1 0 0 1 33.00 513.20 Tm
+(Passport Seva & US) Tj
+ET
+BT
+/F2 7.65 Tf
+0.060 0.110 0.180 rg
+1 0 0 1 33.00 503.90 Tm
+(DS-160 Visa Photo) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 513.20 Tm
+(US Visa DS-160: 600x600 px \(2x2 in\), <=) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 503.90 Tm
+(240 KB JPG, eye height 56-69%. Indian) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 494.60 Tm
+(Passport: 4.5x3.5 cm \(or 630x810 px\),) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 485.30 Tm
+(white bg.) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 513.20 Tm
+(Heavy WhatsApp re-compression strips) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 503.90 Tm
+(EXIF/sRGB and blurs edges; resize) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 494.60 Tm
+(directly from original camera photo.) Tj
+ET
+q
+0.55 w
+0.985 0.990 0.995 rg
+0.820 0.860 0.900 RG
+28.00 433.30 556.00 45.20 re B
+Q
+q 0.50 w 0.82 0.86 0.90 RG 156.00 433.30 m 156.00 478.50 l S Q
+q 0.50 w 0.82 0.86 0.90 RG 370.00 433.30 m 370.00 478.50 l S Q
+BT
+/F2 7.65 Tf
+0.060 0.110 0.180 rg
+1 0 0 1 33.00 468.00 Tm
+(Official University) Tj
+ET
+BT
+/F2 7.65 Tf
+0.060 0.110 0.180 rg
+1 0 0 1 33.00 458.70 Tm
+(CGPA -> % Formulas) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 468.00 Tm
+(CBSE: CGPA * 9.5 | VTU \(2018/21/22\) &) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 458.70 Tm
+(MAKAUT: \(CGPA - 0.75\) * 10 | Anna Univ &) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 449.40 Tm
+(GTU: CGPA * 10 \(or CBCS rule\) | Mumbai:) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 161.00 440.10 Tm
+(7.1*CGPA + 11.) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 468.00 Tm
+(Entering generic CGPA*10 on PSU/IBPS) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 458.70 Tm
+(forms when your university prescribes) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 449.40 Tm
+(\(CGPA-0.75\)*10 causes DV document) Tj
+ET
+BT
+/F1 7.65 Tf
+0.170 0.220 0.290 rg
+1 0 0 1 375.00 440.10 Tm
+(mismatch!) Tj
+ET
+q
+1.00 w
+0.950 0.975 1.000 rg
+0.050 0.480 0.420 RG
+28.00 304.10 556.00 119.20 re B
+Q
+BT
+/F2 8.80 Tf
+0.050 0.120 0.200 rg
+1 0 0 1 38.00 408.80 Tm
+(Fix DPI Headers, Mask Aadhaar & Compute Official CGPA Locally:) Tj
+ET
+BT
+/F2 7.85 Tf
+0.010 0.340 0.680 rg
+1 0 0 1 40.00 394.80 Tm
+(1. Protean NSDL \(200 DPI\) & UTIITSL \(300/600 DPI\) PAN Photo/Sign Writer  ->  fixkb.in/pan-card-photo-si...) Tj
+ET
+q 0.45 w 0.01 0.34 0.68 RG 40.00 393.20 m 479.90 393.20 l S Q
+BT
+/F2 7.85 Tf
+0.010 0.340 0.680 rg
+1 0 0 1 40.00 379.60 Tm
+(2. PAN Card 300 DPI Photo & 600 DPI Signature Rejection Fix Walkthrough  ->  fixkb.in/guides/pan-card-n...) Tj
+ET
+q 0.45 w 0.01 0.34 0.68 RG 40.00 378.00 m 479.90 378.00 l S Q
+BT
+/F2 7.85 Tf
+0.010 0.340 0.680 rg
+1 0 0 1 40.00 364.40 Tm
+(3. Offline UIDAI First-8-Digit Aadhaar Pixel-Burn Masking Utility  ->  fixkb.in/aadhaar-masking-tool/) Tj
+ET
+q 0.45 w 0.01 0.34 0.68 RG 40.00 362.80 m 459.15 362.80 l S Q
+BT
+/F2 7.85 Tf
+0.010 0.340 0.680 rg
+1 0 0 1 40.00 349.20 Tm
+(4. Passport Seva & US Visa DS-160 600x600 px Offline Photo Resizer  ->  fixkb.in/passport-visa-photo-re...) Tj
+ET
+q 0.45 w 0.01 0.34 0.68 RG 40.00 347.60 m 479.90 347.60 l S Q
+BT
+/F2 7.85 Tf
+0.010 0.340 0.680 rg
+1 0 0 1 40.00 334.00 Tm
+(5. Official Indian University CGPA to Percentage Calculator \(CBSE/VTU/Anna\)  ->  fixkb.in/cgpa-to-perce...) Tj
+ET
+q 0.45 w 0.01 0.34 0.68 RG 40.00 332.40 m 479.90 332.40 l S Q
+BT
+/F2 7.85 Tf
+0.010 0.340 0.680 rg
+1 0 0 1 40.00 318.80 Tm
+(6. Open FixKB.in Zero-Upload Exact-KB & JFIF DPI Utility Suite  ->  fixkb.in/) Tj
+ET
+q 0.45 w 0.01 0.34 0.68 RG 40.00 317.20 m 359.55 317.20 l S Q
+BT
+/F1 7.20 Tf
+0.380 0.440 0.520 rg
+1 0 0 1 30.00 24.00 Tm
+(FixKB.in \(https://fixkb.in\) - 100% Browser-RAM Execution. Zero Identity Photos, Aadhaar Scans, or Signatures Leave Your Device.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [478.00 750.00 574.00 765.00] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://fixkb.in/) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [38.00 391.80 574.00 404.30] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://fixkb.in/pan-card-photo-signature-resizer/) >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [38.00 376.60 574.00 389.10] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://fixkb.in/guides/pan-card-nsdl-utiitsl-300-600-dpi-photo-signature-fix/) >> >>
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [38.00 361.40 574.00 373.90] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://fixkb.in/aadhaar-masking-tool/) >> >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [38.00 346.20 574.00 358.70] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://fixkb.in/passport-visa-photo-resizer/) >> >>
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [38.00 331.00 574.00 343.50] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://fixkb.in/cgpa-to-percentage-calculator/) >> >>
+endobj
+14 0 obj
+<< /Type /Annot /Subtype /Link /Rect [38.00 315.80 574.00 328.30] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://fixkb.in/) >> >>
+endobj
+15 0 obj
+<< /Title (PAN 300/600 DPI JFIF Header, UIDAI Aadhaar Masking & CGPA Formula Checklist) /Subject (1-page diagnostic triage sheet for fixing Protean NSDL 200 DPI and UTIITSL 300 DPI / 600 DPI JPEG JFIF header rejections, irreversible UIDAI first-8-digit Aadhaar masking, and official Indian university CGPA-to-percentage formulas.) /Keywords (PAN card 300 DPI photo 600 DPI signature PDF, Protean NSDL vs UTIITSL photo size, UIDAI masked Aadhaar first 8 digits rule, CBSE VTU Anna Mumbai CGPA to percentage formula PDF) /Author (FixKB.in KYC & Academic Utilities \(fixkb.in\)) /Creator (FixKB Reference Engine) /Producer (FixKB Vector PDF 1.4) /CreationDate (D:20261231000000Z) /ModDate (D:20261231000000Z) >>
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000015 00000 n 
+0000000075 00000 n 
+0000000132 00000 n 
+0000000335 00000 n 
+0000009052 00000 n 
+0000009149 00000 n 
+0000009251 00000 n 
+0000009346 00000 n 
+0000009503 00000 n 
+0000009692 00000 n 
+0000009910 00000 n 
+0000010088 00000 n 
+0000010273 00000 n 
+0000010460 00000 n 
+0000010617 00000 n 
+trailer
+<< /Size 16 /Root 1 0 R /Info 15 0 R >>
+startxref
+11342
+%%EOF
